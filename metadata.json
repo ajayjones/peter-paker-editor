@@ -1,0 +1,6 @@
+{
+  "name": "Design Portfolio Studio",
+  "description": "A modern and professional portfolio workspace for freelance designers. Present design work, write persuasive copy tailered to target client markets, and showcase interactive design works.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
